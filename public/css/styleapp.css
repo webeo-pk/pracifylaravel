@@ -1,0 +1,109 @@
+/* Navbar Styles */
+.main-nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    background: #6200ea;
+    color: white;
+}
+
+.main-nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 1rem;
+    padding: 0.5rem 1rem;
+    border-radius: 5px;
+    transition: background 0.3s;
+}
+
+.main-nav a:hover {
+    background: #3700b3;
+}
+
+.back-btn {
+    font-size: 1.2rem;
+}
+
+/* Registration Container */
+.registration-wrapper {
+    display: flex;
+    min-height: 80vh;
+    padding: 2rem;
+}
+
+.registration-image {
+    flex: 1;
+    background: url('https://images.unsplash.com/photo-1584697964358-3e14ca57658b?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80');
+    background-size: cover;
+    background-position: center;
+    border-radius: 10px 0 0 10px;
+}
+
+.registration-container {
+    flex: 1;
+    padding: 2rem;
+    background: white;
+    border-radius: 0 10px 10px 0;
+    box-shadow: 0 0 20px rgba(0,0,0,0.1);
+}
+
+/* Role Selection */
+.role-selection {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1rem;
+    margin-bottom: 2rem;
+}
+
+.role-btn {
+    padding: 1rem;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    cursor: pointer;
+    text-align: center;
+    transition: all 0.3s;
+}
+
+.role-btn.active {
+    border-color: #6200ea;
+    background: #f0e7ff;
+    color: #6200ea;
+    font-weight: 500;
+}
+
+/* Form Styles */
+.registration-form {
+    display: none;
+}
+
+.registration-form.active {
+    display: block;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .registration-wrapper {
+        flex-direction: column;
+        padding: 1rem;
+    }
+
+    .registration-image {
+        height: 200px;
+        border-radius: 10px 10px 0 0;
+    }
+
+    .role-selection {
+        grid-template-columns: 1fr;
+    }
+
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+}
